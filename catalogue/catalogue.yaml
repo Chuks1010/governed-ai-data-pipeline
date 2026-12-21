@@ -1,0 +1,18 @@
+- name: synthetic_candidates
+  description: Fake job candidate records used to test the governance pipeline
+  owner: Head of Data Governance (fictional)
+  steward: HR Data Team (fictional)
+  classification: Sensitive - contains personal data
+  source: Generated with Python Faker (synthetic, no real people)
+  location: data/raw/synthetic_candidates.csv
+  retention: 12 months, then delete
+  lawful_basis: Legitimate interests (illustrative)
+  intended_use: Matching candidates to vacancies in an AI model
+  columns:
+    - {name: candidate_id, type: integer, pii: false}
+    - {name: full_name, type: string, pii: true}
+    - {name: email, type: string, pii: true}
+    - {name: phone, type: string, pii: true}
+    - {name: postcode, type: string, pii: true}
+    - {name: date_of_birth, type: date, pii: true}
+    - {name: cv_notes, type: free text, pii: true}

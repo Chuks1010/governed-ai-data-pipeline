@@ -1,9 +1,9 @@
 dimension,rule,passed,failing_rows,failing_pct,run_time
-Completeness,Email is not blank,True,0,0,2026-12-27 21:03:32
-Completeness,Name is not blank,True,0,0,2026-12-27 21:03:32
-Completeness,Postcode is not blank,True,0,0,2026-12-27 21:03:32
-Uniqueness,Candidate ID is unique,True,0,0,2026-12-27 21:03:32
-Validity,Email format is valid,True,0,0,2026-12-27 21:03:32
-Validity,Postcode format is valid,True,0,0,2026-12-27 21:03:32
-Validity,Birth year is between 1950 and 2008,True,0,0,2026-12-27 21:03:32
-Volume,Row count is between 900 and 1100,True,0,0,2026-12-27 21:03:32
+Completeness,Email is not blank,True,0,0,2026-12-27 22:07:03
+Completeness,Name is not blank,True,0,0,2026-12-27 22:07:03
+Completeness,Postcode is not blank,True,0,0,2026-12-27 22:07:03
+Uniqueness,Candidate ID is unique,True,0,0,2026-12-27 22:07:03
+Validity,Email format is valid,True,0,0,2026-12-27 22:07:03
+Validity,Postcode format is valid,True,0,0,2026-12-27 22:07:03
+Validity,Birth year is between 1950 and 2008,True,0,0,2026-12-27 22:07:03
+Volume,Row count is between 900 and 1100,True,0,0,2026-12-27 22:07:03

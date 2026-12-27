@@ -44,6 +44,7 @@ Full rule-by-rule results are in the `quality/` folder.
 1. Install the packages: `pip install -r requirements.txt`
 2. Download the language model: `python -m spacy download en_core_web_lg`
 3. Run the notebooks in the `notebooks/` folder in numeric order (01, 02, 03 ...).
+4. Run the whole pipeline with one command: `python run_pipeline.py`
 
 ## Project structure
 

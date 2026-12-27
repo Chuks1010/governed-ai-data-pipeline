@@ -1,0 +1,9 @@
+dimension,rule,passed_before,failing_rows_before,passed_after,failing_rows_after
+Completeness,Email is not blank,False,80,True,0
+Completeness,Name is not blank,True,0,True,0
+Completeness,Postcode is not blank,True,0,True,0
+Uniqueness,Candidate ID is unique,False,40,True,0
+Validity,Email format is valid,True,0,True,0
+Validity,Postcode format is valid,True,0,True,0
+Validity,Birth year is between 1950 and 2008,False,15,True,0
+Volume,Row count is between 900 and 1100,True,0,True,0

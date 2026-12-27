@@ -27,6 +27,18 @@ Rejected records were quarantined for review, not deleted. The score reaches 100
 
 Full rule-by-rule results are in the `quality/` folder.
 
+| Dimension    | Rule                                | Before   | After   |
+|:-------------|:------------------------------------|:---------|:--------|
+| Completeness | Email is not blank                  | Fail     | Pass    |
+| Completeness | Name is not blank                   | Pass     | Pass    |
+| Completeness | Postcode is not blank               | Pass     | Pass    |
+| Uniqueness   | Candidate ID is unique              | Fail     | Pass    |
+| Validity     | Email format is valid               | Pass     | Pass    |
+| Validity     | Postcode format is valid            | Pass     | Pass    |
+| Validity     | Birth year is between 1950 and 2008 | Fail     | Pass    |
+| Volume       | Row count is between 900 and 1100   | Pass     | Pass    |
+
+
 ## How to run
 
 1. Install the packages: `pip install -r requirements.txt`
